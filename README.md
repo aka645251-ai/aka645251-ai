@@ -18,6 +18,36 @@
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="divider" />
 
+### 🚀 What I do
+
+- 🌐 Build websites and web apps
+- 🤖 Automate content creation: **one idea in, one video out**
+- ✂️ Turn long streams into short, ready-to-post clips
+- ⏰ Make things run on a schedule, so I don't have to
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="divider" />
+
+### 📦 Featured project
+
+**GTA Clipper** — Turn any stream into ready-to-post clips.
+
+<a href="https://aka645251-ai.github.io/gta-clipper-site/"><img src="https://img.shields.io/badge/Live_Demo-22d3ee?style=for-the-badge&logo=githubpages&logoColor=black" alt="Live demo" /></a>
+<a href="https://github.com/aka645251-ai/gta-clipper-site"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="divider" />
+
+### ⚡ How my daily automation flows
+
+```mermaid
+flowchart LR
+    A["💡 Idea"] --> B["✍️ Script"]
+    B --> C["🎬 Video"]
+    C --> D["📤 Upload"]
+    D --> E["🔁 Repeat tomorrow"]
+```
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="divider" />
+
 ### 🛠 Tools I work with
 
 <p>
